@@ -173,3 +173,6 @@ html:has(.article-history) { scroll-padding-top: 0; }
   .article-history .history-article>a{display:flex}
   .article-history .history-article .article-cover img{height:auto;aspect-ratio:1.9}
 }
+
+.article-history .history-features { grid-template-columns:repeat(2,minmax(0,1fr)); }
+@media(max-width:760px) { .article-history .history-features { grid-template-columns:1fr; } }

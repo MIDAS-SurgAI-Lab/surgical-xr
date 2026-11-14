@@ -158,3 +158,13 @@
 .platform-links a:focus-visible{outline:2px solid currentColor;outline-offset:5px;border-radius:2px}
 
 @media(max-width:760px){.scene-detail.platform-links{display:flex;margin-top:8px;font-size:12px;gap:8px}#overview .scene-link{margin-top:8px}}
+
+/* A quiet bridge from the headset scenes to the Mac workspace. */
+.motion-mac { display:grid; grid-template-columns:1fr 1.15fr; gap:clamp(36px,6vw,92px); align-items:center; padding-block:100px 88px; border-bottom:1px solid var(--line,#d5e0e7); }
+.mac-intro h2 { font-size:clamp(28px,3vw,42px); line-height:1.3; letter-spacing:-.045em; margin:20px 0 24px; }
+.mac-intro>p:not(.scene-label) { max-width:46ch; color:#566e80; font-size:17px; line-height:1.8; }
+.mac-intro .scene-link { margin-top:24px; }
+.mac-preview { display:block; border-radius:18px; background:radial-gradient(ellipse at 5% 100%,#c7dfee,transparent 60%),#e9eef1; padding:18px; box-shadow:0 20px 48px #21465f12; }
+.mac-preview img { display:block; width:100%; height:auto; border-radius:10px; }
+.mac-preview:focus-visible { outline:3px solid #346587; outline-offset:6px; }
+@media(max-width:760px) { .motion-mac { grid-template-columns:1fr; gap:30px; padding-block:52px; } .mac-intro>p:not(.scene-label) { font-size:16px; } .mac-preview { padding:10px; border-radius:14px; } }
