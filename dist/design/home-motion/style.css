@@ -18,6 +18,41 @@
 @media(max-height:680px) and (min-width:761px){.motion-enabled .tour-sticky{min-height:0}.scene-copy h1{font-size:40px}.scene-copy h2{font-size:34px}.scene-body{margin-top:15px;font-size:14px}.scene-label{margin-bottom:15px}.scene-link,.scene-detail{margin-top:15px}.motion-enabled .tour-bottom{padding-bottom:20px}.motion-enabled .scene-frame{max-height:calc(100svh - 190px)}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.tour-scene{padding-block:65px}.scene-frame{transform:none}}
 
+/* Keep both identities close; the prototype note belongs to Surgical XR. */
+.motion-lab-footer {
+  color:#edf3f7;
+  background:radial-gradient(ellipse at 95% 0%,#354b57 0%,transparent 65%),linear-gradient(110deg,#10283d,#1b3c55);
+}
+.motion-lab-footer .footer-inner {
+  display:grid; grid-template-columns:max-content minmax(0,max-content);
+  justify-content:start; align-items:center; --footer-brand-gap:56px; gap:var(--footer-brand-gap); padding-block:56px;
+}
+.footer-project { flex-shrink:0; }
+.footer-project-name { display:inline-block; font-size:clamp(27px,2.2vw,32px); font-weight:700; letter-spacing:-.045em; line-height:1.25; }
+.footer-project-note { margin-top:10px; font-size:13px; line-height:1.6; color:#b4c8d6; }
+.footer-lab { position:relative; display:flex; align-items:center; gap:24px; min-width:0; }
+.footer-lab::before { content:""; position:absolute; left:calc(var(--footer-brand-gap) / -2); top:50%; width:1px; height:64px; background:#9dbbd34d; transform:translateY(-50%); pointer-events:none; }
+.footer-lab-logo { width:104px; height:auto; flex-shrink:0; filter:invert(1); mix-blend-mode:screen; }
+.footer-lab-name { font-size:18px; line-height:1.6; letter-spacing:-.02em; }
+.motion-lab-footer a:focus-visible { outline-color:#c6def1; }
+@media(max-width:1100px) {
+  .motion-lab-footer .footer-inner { --footer-brand-gap:40px; padding-block:44px; }
+  .footer-lab { gap:18px; }
+  .footer-lab-logo { width:80px; }
+  .footer-lab-name { font-size:16px; }
+}
+@media(max-width:760px) {
+  .motion-lab-footer .footer-inner { grid-template-columns:1fr; --footer-brand-gap:24px; padding-block:36px; }
+  .footer-lab::before { left:0; top:calc(var(--footer-brand-gap) / -2); width:100%; height:1px; transform:none; }
+  .footer-project-name { font-size:27px; }
+  .footer-project-note { margin-top:8px; font-size:12px; }
+  .footer-lab { gap:20px; }
+  .footer-lab-logo { width:80px; }
+  .footer-lab-name { font-size:16px; }
+}
+@media(max-width:380px) { .footer-lab-logo { width:66px; } .footer-lab { gap:16px; } }
+@media(forced-colors:active) { .footer-lab-logo { forced-color-adjust:none; } }
+
 /* Local edge lighting: a warm highlight on the right, blue below the film. */
 .tour-sticky, #overview {
   --overview-background:
