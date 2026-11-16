@@ -2,6 +2,7 @@
   "pages": [
     "index.html",
     "history.html",
+    "vision-mac-roles.html",
     "mac-app.html",
     "vision-pro.html",
     "roadmap.html",
@@ -21,6 +22,7 @@
     "home-design.html",
     "home-design-b.html",
     "home-design-light.html",
+    "en/vision-mac-roles.html",
     "en/mac-app.html",
     "en/vision-pro.html",
     "en/endoscope-series.html",
@@ -56,6 +58,7 @@
       "en/orchestra.html",
       "en/roadmap.html",
       "en/robopose.html",
+      "en/vision-mac-roles.html",
       "en/vision-pro.html",
       "en/vitals-build.html",
       "endoscope-cv190-full-hd.html",
@@ -73,6 +76,7 @@
       "orchestra.html",
       "roadmap.html",
       "robopose.html",
+      "vision-mac-roles.html",
       "vision-pro.html",
       "vitals-build.html"
     ]

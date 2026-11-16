@@ -1,0 +1,30 @@
+.design-note-section { padding-block:56px 8px; scroll-margin-top:110px; }
+.design-note-entry { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:48px; padding:34px 38px; background:#f0f5f8; border:1px solid #cbdbe6; border-radius:14px; color:#213c52; text-decoration:none; }
+.design-note-entry .design-note-label,.design-note-related .design-note-label { margin:0 0 12px; color:#426783; font-size:12px; font-weight:600; line-height:1.5; letter-spacing:.025em; }
+.design-note-entry h2 { margin:0; font-size:clamp(24px,2.4vw,32px); line-height:1.4; letter-spacing:-.035em; }
+.design-note-entry .design-note-summary { max-width:700px; margin:14px 0 0; font-size:16px; line-height:1.8; color:#4b6274; }
+.design-note-cta { display:inline-flex; align-items:center; gap:24px; min-height:44px; border-bottom:1px solid #90a9bc; color:#2b5879; font-size:14px; font-weight:600; white-space:nowrap; }
+.design-note-cta>span { font-size:19px; }
+.design-note-entry:hover { background:#e8f0f5; border-color:#9bb5c9; }
+.design-note-entry:hover h2 { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:6px; }
+.design-note-entry:focus-visible,.design-note-related:focus-visible { outline:3px solid #5686b2; outline-offset:4px; }
+.design-note-history { grid-column:1 / -1; scroll-margin-top:110px; }
+.article-history .design-note-history .design-note-entry { padding:28px 32px; }
+.article-history .design-note-history h2 { font-size:26px; }
+.article-history .design-note-history .design-note-summary { font-size:15px; }
+.article-mac-app .related-grid:has(.design-note-related) { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.design-note-related { scroll-margin-top:110px; }
+.article-mac-app .design-note-related .design-note-label { margin:0 0 10px; }
+.design-note-related h3>span { flex-shrink:0; }
+@media(max-width:900px) {
+  .design-note-entry { grid-template-columns:1fr; gap:20px; padding:28px; }
+  .design-note-cta { justify-self:start; }
+}
+@media(max-width:760px) {
+  .design-note-section { padding-block:36px 0; }
+  .design-note-entry,.article-history .design-note-history .design-note-entry { padding:24px; gap:18px; }
+  .design-note-entry h2,.article-history .design-note-history h2 { font-size:24px; }
+  .design-note-entry .design-note-summary,.article-history .design-note-history .design-note-summary { font-size:15px; }
+  .article-mac-app .related-grid:has(.design-note-related) { grid-template-columns:1fr; }
+  .article-vision-pro .article-nav { flex-wrap:wrap; gap:6px 22px; }
+}
