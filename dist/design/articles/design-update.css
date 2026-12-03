@@ -1,0 +1,25 @@
+.design-update {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 34px clamp(18px, 4.8vw, 64px) 68px;
+  color: #182b28;
+}
+.design-update header { margin-bottom: 26px; }
+.design-update header a,
+.design-update > p a { color: #48605a; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; }
+.design-update h1 { margin: 24px 0 0; font-size: clamp(29px, 4vw, 47px); line-height: 1.2; letter-spacing: -.052em; }
+.design-update .screen-gallery { display: grid; gap: clamp(32px, 5vw, 64px); }
+.design-update figure { margin: 0; min-width: 0; }
+.design-update figure a { display: block; cursor: zoom-in; }
+.design-update figure img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.design-update figcaption { max-width: 66ch; margin-top: 10px; color: #4c605b; font-size: 15px; line-height: 1.65; text-align: left; }
+.design-update > p { margin-top: 22px; }
+@media (max-width: 700px) {
+  .design-update { padding-top: 22px; }
+  .design-update figcaption { font-size: 14px; }
+}
+@media print {
+  .design-update { padding: 0; }
+  .design-update header a, .design-update > p { display: none; }
+  .design-update figure { break-inside: avoid; }
+}
